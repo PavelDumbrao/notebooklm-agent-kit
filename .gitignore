@@ -1,0 +1,13 @@
+.env
+.env.*
+*.sqlite3
+*.db
+__pycache__/
+*.pyc
+.DS_Store
+notebooklm_exports/
+storage_state.json
+master_token.json
+cookies.json
+*.cookie
+*.token
